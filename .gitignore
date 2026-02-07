@@ -1,0 +1,6 @@
+# Local env (do not commit API keys)
+.env
+.env.local
+.venv/
+*.pyc
+__pycache__/
